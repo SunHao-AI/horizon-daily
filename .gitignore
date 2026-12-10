@@ -38,6 +38,8 @@ ENV/
 
 # Data files (keep structure, ignore content)
 data/config.json
+# This deployment intentionally commits a secret-free config for GitHub Actions.
+!data/config.json
 data/seen.json
 data/summaries/*.md
 data/subscribers.json

@@ -1,0 +1,150 @@
+{
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0.3,
+    "max_tokens": 8192,
+    "throttle_sec": 0,
+    "analysis_concurrency": 4,
+    "enrichment_concurrency": 3,
+    "languages": [
+      "zh"
+    ]
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "tech-blog": {
+        "threshold": 4.0,
+        "topic_dedup": false
+      }
+    }
+  },
+  "display": {
+    "icon_style": "emoji"
+  },
+  "sources": {
+    "github": [
+      {
+        "type": "repo_releases",
+        "owner": "vllm-project",
+        "repo": "vllm",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "tech-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "huggingface",
+        "repo": "transformers",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "tech-news"
+      }
+    ],
+    "hackernews": {
+      "enabled": true,
+      "fetch_top_stories": 25,
+      "min_score": 100,
+      "category": "ai-news",
+      "profile": "tech-news"
+    },
+    "rss": [
+      {
+        "name": "arXiv cs.AI",
+        "url": "https://export.arxiv.org/rss/cs.AI",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-news"
+      },
+      {
+        "name": "arXiv cs.LG",
+        "url": "https://export.arxiv.org/rss/cs.LG",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-news"
+      },
+      {
+        "name": "arXiv cs.CL",
+        "url": "https://export.arxiv.org/rss/cs.CL",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-news"
+      },
+      {
+        "name": "vLLM Blog",
+        "url": "https://vllm.ai/blog/rss.xml",
+        "enabled": true,
+        "category": "llm-inference",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "量子位",
+        "url": "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml",
+        "enabled": true,
+        "category": "ai-news",
+        "profile": "tech-news"
+      },
+      {
+        "name": "新智元",
+        "url": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
+        "enabled": true,
+        "category": "ai-news",
+        "profile": "tech-news"
+      },
+      {
+        "name": "AIHOT 日报",
+        "url": "https://aihot.news/feed/daily.xml",
+        "enabled": true,
+        "category": "ai-news",
+        "profile": "tech-news"
+      }
+    ],
+    "reddit": {
+      "enabled": true,
+      "subreddits": [
+        {
+          "subreddit": "MachineLearning",
+          "enabled": true,
+          "sort": "hot",
+          "time_filter": "day",
+          "fetch_limit": 15,
+          "min_score": 50,
+          "category": "ai-news",
+          "profile": "tech-news"
+        }
+      ],
+      "users": [],
+      "fetch_comments": 5
+    },
+    "google_news": {
+      "enabled": true,
+      "query": "\"artificial intelligence\" OR \"large language model\"",
+      "language": "en",
+      "country": "US",
+      "max_results": 50,
+      "category": "ai-news",
+      "profile": "tech-news"
+    }
+  },
+  "collection": {
+    "time_window_hours": 24
+  },
+  "digest": {
+    "max_items": 18,
+    "profile_order": [
+      "tech-news",
+      "tech-blog"
+    ],
+    "category_groups": {},
+    "default_group": "other",
+    "default_group_limit": null
+  }
+}

@@ -6,6 +6,11 @@ on:
     paths: ['docs/**', 'skills/horizon/**', 'LICENSE', '.github/workflows/deploy-docs.yml']
   workflow_dispatch:
 
+concurrency:
+  # Keep Pages deployments from the daily run and this workflow serialized.
+  group: horizon-pages
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
