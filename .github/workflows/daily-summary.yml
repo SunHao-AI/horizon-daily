@@ -38,7 +38,8 @@ jobs:
       - name: Run Horizon
         env:
           # Secrets are injected here; data/config.json only references the names.
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          HORIZON_AI_BASE_URL: ${{ secrets.HORIZON_AI_BASE_URL }}
+          MY_API_KEY: ${{ secrets.MY_API_KEY }}
           # Higher GitHub API rate limit for the GitHub releases source.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run horizon --hours 24
