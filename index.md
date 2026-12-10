@@ -1,11 +1,11 @@
 ---
 layout: default
-title: AI 中文日报
+title: AI 技术日报｜Agent / LLM / 多模态 / CV / NLP
 ---
 
-# AI 中文日报
+# AI 技术日报｜Agent / LLM / 多模态 / CV / NLP
 
-每天早上自动生成，聚合 Hacker News、Google News、arXiv、Reddit 与中文 AI 媒体的最新动态，由 AI 筛选并生成中文简报。
+每天早上自动生成，聚合 arXiv、Hacker News、Google News、Reddit、实验室技术博客与中文 AI 媒体的最新内容，由 AI 聚焦 Agent、大模型、多模态、CV 与 NLP 进行筛选和提炼。
 
 ## 每日简报
 
