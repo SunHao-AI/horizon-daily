@@ -51,7 +51,7 @@
     ],
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 25,
+      "fetch_top_stories": 15,
       "min_score": 100,
       "category": "ai-news",
       "profile": "tech-news"
@@ -79,10 +79,48 @@
         "profile": "tech-news"
       },
       {
+        "name": "arXiv cs.CV",
+        "url": "https://export.arxiv.org/rss/cs.CV",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-news"
+      },
+      {
+        "name": "arXiv cs.MA",
+        "url": "https://export.arxiv.org/rss/cs.MA",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-news"
+      },
+      {
         "name": "vLLM Blog",
         "url": "https://vllm.ai/blog/rss.xml",
         "enabled": true,
         "category": "llm-inference",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "ai-lab-blog",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Microsoft Research Blog",
+        "url": "https://www.microsoft.com/en-us/research/feed/",
+        "enabled": true,
+        "category": "ai-lab-blog",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "BAIR Blog",
+        "url": "https://bair.berkeley.edu/blog/feed.xml",
+        "enabled": true,
+        "category": "ai-lab-blog",
         "profile": "tech-blog",
         "content_extractor": "trafilatura"
       },
@@ -127,7 +165,7 @@
     },
     "google_news": {
       "enabled": true,
-      "query": "\"artificial intelligence\" OR \"large language model\"",
+      "query": "\"AI agent\" OR \"large language model\" OR LLM OR \"vision-language model\" OR \"multimodal model\" OR \"computer vision\" OR \"natural language processing\"",
       "language": "en",
       "country": "US",
       "max_results": 50,
@@ -144,7 +182,23 @@
       "tech-news",
       "tech-blog"
     ],
-    "category_groups": {},
+    "group_by": "profile",
+    "category_groups": {
+      "news": {
+        "name": "AI 技术动态",
+        "limit": 12,
+        "categories": [
+          "tech-news"
+        ]
+      },
+      "blog": {
+        "name": "深度技术",
+        "limit": 6,
+        "categories": [
+          "tech-blog"
+        ]
+      }
+    },
     "default_group": "other",
     "default_group_limit": null
   }
