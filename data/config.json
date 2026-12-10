@@ -1,6 +1,6 @@
 {
   "ai": {
-    "provider": "vllm",
+    "provider": "ollama",
     "model": "qwen3.8-flash-next",
     "base_url": "${HORIZON_AI_BASE_URL}",
     "api_key_env": "MY_API_KEY",
