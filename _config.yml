@@ -1,0 +1,23 @@
+theme: jekyll-theme-cayman
+title: AI 中文日报
+description: 每天自动更新的 AI 领域中文简报
+baseurl: "/horizon-daily" # the subpath of your site, e.g. /blog
+url: "https://sunhao-ai.github.io" # base host; the site lives under baseurl
+
+# Build settings
+markdown: kramdown
+future: true # Allow future posts to be published
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - ".github"
+  - "node_modules"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
