@@ -1,0 +1,43 @@
+{
+  "id": "science-popular",
+  "name": "Science and Technology Explainers",
+  "display_names": {
+    "zh": "科普解读",
+    "en": "Science & Explainers"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "content": {
+    "analysis_max_chars": 8000,
+    "enrichment_max_chars": 16000,
+    "sampling": "head-middle-tail"
+  },
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "primary": true
+      },
+      {
+        "id": "background",
+        "type": "section",
+        "tools": ["web_search"]
+      },
+      {
+        "id": "key_terms",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      },
+      {
+        "id": "takeaway",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      }
+    ]
+  }
+}

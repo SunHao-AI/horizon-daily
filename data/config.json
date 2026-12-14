@@ -24,6 +24,10 @@
       "tech-blog": {
         "threshold": 4.0,
         "topic_dedup": false
+      },
+      "science-popular": {
+        "threshold": 5.5,
+        "topic_dedup": true
       }
     }
   },
@@ -144,6 +148,44 @@
         "enabled": true,
         "category": "ai-news",
         "profile": "tech-news"
+      },
+      {
+        "name": "机器之心",
+        "url": "https://wechat2rss.xlab.app/feed/51e92aad2728acdd1fda7314be32b16639353001.xml",
+        "enabled": true,
+        "category": "science-popular",
+        "profile": "science-popular"
+      },
+      {
+        "name": "少数派",
+        "url": "https://sspai.com/feed",
+        "enabled": true,
+        "category": "science-popular",
+        "profile": "science-popular",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "爱范儿",
+        "url": "https://www.ifanr.com/feed",
+        "enabled": true,
+        "category": "science-popular",
+        "profile": "science-popular",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/feed",
+        "enabled": true,
+        "category": "science-popular",
+        "profile": "science-popular",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "知乎日报",
+        "url": "https://rsshub.liumingye.cn/zhihu/daily",
+        "enabled": true,
+        "category": "science-popular",
+        "profile": "science-popular"
       }
     ],
     "reddit": {
@@ -180,22 +222,30 @@
     "max_items": 18,
     "profile_order": [
       "tech-news",
-      "tech-blog"
+      "tech-blog",
+      "science-popular"
     ],
     "group_by": "profile",
     "category_groups": {
       "news": {
         "name": "AI 技术动态",
-        "limit": 12,
+        "limit": 10,
         "categories": [
           "tech-news"
         ]
       },
       "blog": {
         "name": "深度技术",
-        "limit": 6,
+        "limit": 4,
         "categories": [
           "tech-blog"
+        ]
+      },
+      "science": {
+        "name": "科普解读",
+        "limit": 4,
+        "categories": [
+          "science-popular"
         ]
       }
     },
