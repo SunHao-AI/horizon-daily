@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 title: AI 技术日报｜Agent / LLM / 多模态 / CV / NLP
-description: 聚焦 Agent、大模型、多模态、计算机视觉与 NLP 的每日中文技术简报，关注论文、模型与工程实践。
+description: 聚焦 Agent、大模型、多模态、计算机视觉与 NLP 的每日中文技术简报，关注论文、模型、工程实践与科普解读。
 baseurl: "/horizon-daily" # the subpath of your site, e.g. /blog
 url: "https://sunhao-ai.github.io" # base host; the site lives under baseurl
 
